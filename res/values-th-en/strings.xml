@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+  <string name="abc_action_bar_home_description">ไปหน้าหลัก (Home)</string>
+  <string name="abc_action_bar_up_description">กลับขึ้น (Up)</string>
+  <string name="abc_action_menu_overflow_description">ตัวเลือกเพิ่มเติม (More options)</string>
+  <string name="abc_action_mode_done">เสร็จสิ้น (Done)</string>
+  <string name="abc_activity_chooser_view_see_all">ดูทั้งหมด (See all)</string>
+  <string name="abc_activitychooserview_choose_application">เลือกแอป (Choose app)</string>
+  <string name="abc_capital_off">ปิด (OFF)</string>
+  <string name="abc_capital_on">เปิด (ON)</string>
+  <string name="abc_search_hint">ค้นหา… (Search…)</string>
+  <string name="yes">ใช่ (Yes)</string>
+  <string name="no">ไม่ใช่ (No)</string>
+  <string name="ok">ตกลง (OK)</string>
+  <string name="cancel">ยกเลิก (Cancel)</string>
+  <string name="save">บันทึก (Save)</string>
+  <string name="delete">ลบ (Delete)</string>
+  <string name="edit">แก้ไข (Edit)</string>
+  <string name="search">ค้นหา (Search)</string>
+  <string name="settings">ตั้งค่า (Settings)</string>
+  <string name="about">เกี่ยวกับ (About)</string>
+  <string name="help">ช่วยเหลือ (Help)</string>
+  <string name="back">กลับ (Back)</string>
+  <string name="exit">ออก (Exit)</string>
+</resources>
